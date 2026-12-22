@@ -5,7 +5,11 @@ binaries and existing Exporter VPM repository registrations.
 
 - Official website source: [vr-vlog-website](https://github.com/mitsuya0077/vr-vlog-website).
 - Old entry point: `https://mitsuya0077.github.io/vr-vlog/`.
-- Destination: `https://mitsuya0077.github.io/vr-vlog-website/`.
+- Destination: `https://vrvlog.fun/` (`#privacy` and the no-JavaScript
+  fallback open `https://vrvlog.fun/privacy/`).
+- Former project URL: `https://mitsuya0077.github.io/vr-vlog-website/...` is
+  forwarded by `404.html` to the same path on `https://vrvlog.fun/` after the
+  project site stops publishing on GitHub Pages.
 - The legacy page preserves query strings and fragments (including `#privacy`)
   through a fixed-destination JavaScript redirect. Without JavaScript it uses
   an HTML refresh and a visible privacy-policy link. With no fragment, privacy
